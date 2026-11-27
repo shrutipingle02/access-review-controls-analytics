@@ -86,4 +86,4 @@ These limits are listed as gaps in the workbook instead of being guessed.
 
 ## Tools
 
-Python (pandas, scikit-learn, matplotlib), SQL (SQLite), Excel (openpyxl), Tableau
+Python (pandas, scikit-learn, matplotlib), SQL (SQLite), Excel, Tableau

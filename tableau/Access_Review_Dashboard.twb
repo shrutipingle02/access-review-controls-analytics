@@ -1,0 +1,1361 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<workbook source-build='2021.4.0 (20214.21.1214.0942)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Access Summary' inline='true' name='federated.access' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='access' name='textscan.access'>
+            <connection class='textscan' directory='Data/Data' filename='access_summary.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.access' name='access_summary.csv' table='[access_summary#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='Department' ordinal='0' />
+            <column datatype='string' name='Manager' ordinal='1' />
+            <column datatype='string' name='Baseline Status' ordinal='2' />
+            <column datatype='string' name='Decision' ordinal='3' />
+            <column datatype='string' name='Priority' ordinal='4' />
+            <column datatype='string' name='Top Department' ordinal='5' />
+            <column datatype='string' name='Top Manager' ordinal='6' />
+            <column datatype='integer' name='Requests' ordinal='7' />
+            <column datatype='integer' name='Denied' ordinal='8' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>Department</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Department]</local-name>
+            <parent-name>[access_summary.csv]</parent-name>
+            <remote-alias>Department</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Manager</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Manager]</local-name>
+            <parent-name>[access_summary.csv]</parent-name>
+            <remote-alias>Manager</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Baseline Status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Baseline Status]</local-name>
+            <parent-name>[access_summary.csv]</parent-name>
+            <remote-alias>Baseline Status</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Decision</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Decision]</local-name>
+            <parent-name>[access_summary.csv]</parent-name>
+            <remote-alias>Decision</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Priority</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Priority]</local-name>
+            <parent-name>[access_summary.csv]</parent-name>
+            <remote-alias>Priority</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Top Department</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Top Department]</local-name>
+            <parent-name>[access_summary.csv]</parent-name>
+            <remote-alias>Top Department</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Top Manager</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Top Manager]</local-name>
+            <parent-name>[access_summary.csv]</parent-name>
+            <remote-alias>Top Manager</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Requests</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Requests]</local-name>
+            <parent-name>[access_summary.csv]</parent-name>
+            <remote-alias>Requests</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Denied</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Denied]</local-name>
+            <parent-name>[access_summary.csv]</parent-name>
+            <remote-alias>Denied</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[Department]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Manager]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Baseline Status]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Decision]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Priority]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Top Department]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Top Manager]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[Requests]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[Denied]' role='measure' type='quantitative' />
+      <column caption='Denial Rate' datatype='real' default-format='p0.0%' name='[Calculation_101]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([Denied]) / SUM([Requests])' />
+      </column>
+      <column caption='Grants to Review' datatype='integer' default-format='n#,##0' name='[Calculation_102]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IF [Priority] &lt;&gt; &apos;Not in review queue&apos; THEN [Requests] ELSE 0 END)' />
+      </column>
+      <column caption='P1 Grants' datatype='integer' default-format='n#,##0' name='[Calculation_103]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IF [Priority] = &apos;P1 - Review first&apos; THEN [Requests] ELSE 0 END)' />
+      </column>
+      <column caption='Approved Outside Baseline' datatype='integer' default-format='n#,##0' name='[Calculation_104]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IF [Baseline Status] = &apos;Outside baseline&apos; AND [Decision] = &apos;Approved&apos; THEN [Requests] ELSE 0 END)' />
+      </column>
+      <extract count='-1' enabled='true' units='records'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Data/access_summary.hyper' default-settings='yes' schema='Extract' sslmode='' tablename='Extract' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>Department</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Department]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Department</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Manager</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Manager]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Manager</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Baseline Status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Baseline Status]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Baseline Status</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Decision</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Decision]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Decision</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Priority</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Priority]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Priority</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Top Department</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Top Department]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Top Department</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Top Manager</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Top Manager]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Top Manager</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Requests</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Requests]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Requests</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Denied</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Denied]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Denied</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <style>
+        <style-rule element='mark'>
+        <encoding attr='color' field='[none:Priority:nk]' type='palette'>
+          <map to='#2E1F5E'>
+            <bucket>&quot;P1 - Review first&quot;</bucket>
+          </map>
+          <map to='#5B3FA8'>
+            <bucket>&quot;P2 - Review this quarter&quot;</bucket>
+          </map>
+          <map to='#C9BFE6'>
+            <bucket>&quot;P3 - Routine review&quot;</bucket>
+          </map>
+        </encoding>
+        <encoding attr='color' field='[none:Baseline Status:nk]' type='palette'>
+          <map to='#2E1F5E'>
+            <bucket>&quot;Outside baseline&quot;</bucket>
+          </map>
+          <map to='#C9BFE6'>
+            <bucket>&quot;Within baseline&quot;</bucket>
+          </map>
+          <map to='#d6d3dc'>
+            <bucket>&quot;Not assessed (small department)&quot;</bucket>
+          </map>
+        </encoding>
+        </style-rule>
+      </style>
+    </datasource>
+    <datasource caption='Risk Heat Map' inline='true' name='federated.heat' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='heat' name='textscan.heat'>
+            <connection class='textscan' directory='Data/Data' filename='risk_heat_map.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.heat' name='risk_heat_map.csv' table='[risk_heat_map#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='Likelihood' ordinal='0' />
+            <column datatype='string' name='Likelihood Label' ordinal='1' />
+            <column datatype='integer' name='Impact' ordinal='2' />
+            <column datatype='string' name='Impact Label' ordinal='3' />
+            <column datatype='integer' name='Score' ordinal='4' />
+            <column datatype='string' name='Level' ordinal='5' />
+            <column datatype='integer' name='Risk Count' ordinal='6' />
+            <column datatype='string' name='Risk IDs' ordinal='7' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>Likelihood</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Likelihood]</local-name>
+            <parent-name>[risk_heat_map.csv]</parent-name>
+            <remote-alias>Likelihood</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Likelihood Label</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Likelihood Label]</local-name>
+            <parent-name>[risk_heat_map.csv]</parent-name>
+            <remote-alias>Likelihood Label</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Impact</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Impact]</local-name>
+            <parent-name>[risk_heat_map.csv]</parent-name>
+            <remote-alias>Impact</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Impact Label</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Impact Label]</local-name>
+            <parent-name>[risk_heat_map.csv]</parent-name>
+            <remote-alias>Impact Label</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Score</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Score]</local-name>
+            <parent-name>[risk_heat_map.csv]</parent-name>
+            <remote-alias>Score</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Level</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Level]</local-name>
+            <parent-name>[risk_heat_map.csv]</parent-name>
+            <remote-alias>Level</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Risk Count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Risk Count]</local-name>
+            <parent-name>[risk_heat_map.csv]</parent-name>
+            <remote-alias>Risk Count</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Risk IDs</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Risk IDs]</local-name>
+            <parent-name>[risk_heat_map.csv]</parent-name>
+            <remote-alias>Risk IDs</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='integer' name='[Likelihood]' role='measure' type='quantitative' />
+      <column datatype='string' name='[Likelihood Label]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[Impact]' role='measure' type='quantitative' />
+      <column datatype='string' name='[Impact Label]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[Score]' role='measure' type='quantitative' />
+      <column datatype='string' name='[Level]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[Risk Count]' role='measure' type='quantitative' />
+      <column datatype='string' name='[Risk IDs]' role='dimension' type='nominal' />
+
+      <extract count='-1' enabled='true' units='records'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='hyper' dbname='Data/Data/risk_heat_map.hyper' default-settings='yes' schema='Extract' sslmode='' tablename='Extract' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>Likelihood</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Likelihood]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Likelihood</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Likelihood Label</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Likelihood Label]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Likelihood Label</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Impact</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Impact]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Impact</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Impact Label</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Impact Label]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Impact Label</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Score</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Score]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Score</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Level</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Level]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Level</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Risk Count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Risk Count]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Risk Count</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Risk IDs</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Risk IDs]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>Risk IDs</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <style>
+        <style-rule element='mark'>
+        <encoding attr='color' field='[none:Level:nk]' type='palette'>
+          <map to='#B23A3A'>
+            <bucket>&quot;Critical&quot;</bucket>
+          </map>
+          <map to='#D98E04'>
+            <bucket>&quot;High&quot;</bucket>
+          </map>
+          <map to='#D9A404'>
+            <bucket>&quot;Medium&quot;</bucket>
+          </map>
+          <map to='#3E8E5E'>
+            <bucket>&quot;Low&quot;</bucket>
+          </map>
+        </encoding>
+        </style-rule>
+      </style>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='KPI Requests'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#2E1F5E' fontname='Arial' fontsize='12'>Access requests reviewed</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Access Summary' name='federated.access' />
+          </datasources>
+          <datasource-dependencies datasource='federated.access'>
+            <column datatype='integer' name='[Requests]' role='measure' type='quantitative' />
+            <column-instance column='[Requests]' derivation='Sum' name='[sum:Requests:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-size' value='26' />
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#2E1F5E' />
+            <format attr='font-family' value='Arial' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.access].[sum:Requests:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows></rows>
+        <cols></cols>
+      </table>
+    </worksheet>
+    <worksheet name='KPI Denial Rate'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#2E1F5E' fontname='Arial' fontsize='12'>Requests denied</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Access Summary' name='federated.access' />
+          </datasources>
+          <datasource-dependencies datasource='federated.access'>
+            <column caption='Denial Rate' datatype='real' default-format='p0.0%' name='[Calculation_101]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([Denied]) / SUM([Requests])' />
+            </column>
+            <column-instance column='[Calculation_101]' derivation='User' name='[usr:Calculation_101:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-size' value='26' />
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#2E1F5E' />
+            <format attr='font-family' value='Arial' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.access].[usr:Calculation_101:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows></rows>
+        <cols></cols>
+      </table>
+    </worksheet>
+    <worksheet name='KPI To Review'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#2E1F5E' fontname='Arial' fontsize='12'>Approved grants to re-check</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Access Summary' name='federated.access' />
+          </datasources>
+          <datasource-dependencies datasource='federated.access'>
+            <column caption='Grants to Review' datatype='integer' default-format='n#,##0' name='[Calculation_102]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(IF [Priority] &lt;&gt; &apos;Not in review queue&apos; THEN [Requests] ELSE 0 END)' />
+            </column>
+            <column-instance column='[Calculation_102]' derivation='User' name='[usr:Calculation_102:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-size' value='26' />
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#2E1F5E' />
+            <format attr='font-family' value='Arial' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.access].[usr:Calculation_102:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows></rows>
+        <cols></cols>
+      </table>
+    </worksheet>
+    <worksheet name='KPI P1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#2E1F5E' fontname='Arial' fontsize='12'>Review first (P1)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Access Summary' name='federated.access' />
+          </datasources>
+          <datasource-dependencies datasource='federated.access'>
+            <column caption='P1 Grants' datatype='integer' default-format='n#,##0' name='[Calculation_103]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(IF [Priority] = &apos;P1 - Review first&apos; THEN [Requests] ELSE 0 END)' />
+            </column>
+            <column-instance column='[Calculation_103]' derivation='User' name='[usr:Calculation_103:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-size' value='26' />
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#B23A3A' />
+            <format attr='font-family' value='Arial' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.access].[usr:Calculation_103:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows></rows>
+        <cols></cols>
+      </table>
+    </worksheet>
+    <worksheet name='Baseline'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#2E1F5E' fontname='Arial' fontsize='12'>Unusual access is denied almost 3x more often</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Access Summary' name='federated.access' />
+          </datasources>
+          <datasource-dependencies datasource='federated.access'>
+            <column datatype='string' name='[Baseline Status]' role='dimension' type='nominal' />
+            <column caption='Denial Rate' datatype='real' default-format='p0.0%' name='[Calculation_101]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([Denied]) / SUM([Requests])' />
+            </column>
+            <column-instance column='[Baseline Status]' derivation='None' name='[none:Baseline Status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_101]' derivation='User' name='[usr:Calculation_101:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <sort class='computed' column='[federated.access].[none:Baseline Status:nk]' direction='DESC' using='[federated.access].[usr:Calculation_101:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='label'>
+            <format attr='font-family' value='Arial' />
+            <format attr='font-size' value='9' />
+            <format attr='color' value='#2E1F5E' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='font-family' value='Arial' />
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='font-family' value='Arial' />
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.access].[none:Baseline Status:nk]' />
+              <text column='[federated.access].[usr:Calculation_101:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.access].[none:Baseline Status:nk]</rows>
+        <cols>[federated.access].[usr:Calculation_101:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name='Review Queue'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#2E1F5E' fontname='Arial' fontsize='12'>8,199 approved grants to re-check, ranked by the risk model</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Access Summary' name='federated.access' />
+          </datasources>
+          <datasource-dependencies datasource='federated.access'>
+            <column datatype='string' name='[Priority]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Requests]' role='measure' type='quantitative' />
+            <column-instance column='[Priority]' derivation='None' name='[none:Priority:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Requests]' derivation='Sum' name='[sum:Requests:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.access].[none:Priority:nk]'>
+            <groupfilter function='except'>
+              <groupfilter function='level-members' level='[none:Priority:nk]' />
+              <groupfilter function='member' level='[none:Priority:nk]' member='&quot;Not in review queue&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.access].[none:Priority:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='label'>
+            <format attr='font-family' value='Arial' />
+            <format attr='font-size' value='9' />
+            <format attr='color' value='#2E1F5E' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='font-family' value='Arial' />
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='font-family' value='Arial' />
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.access].[none:Priority:nk]' />
+              <text column='[federated.access].[sum:Requests:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.access].[none:Priority:nk]</rows>
+        <cols>[federated.access].[sum:Requests:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name='Top Departments'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#2E1F5E' fontname='Arial' fontsize='12'>Departments that deny the most (100+ requests)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Access Summary' name='federated.access' />
+          </datasources>
+          <datasource-dependencies datasource='federated.access'>
+            <column datatype='string' name='[Department]' role='dimension' type='nominal' />
+            <column caption='Denial Rate' datatype='real' default-format='p0.0%' name='[Calculation_101]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([Denied]) / SUM([Requests])' />
+            </column>
+            <column datatype='string' name='[Top Department]' role='dimension' type='nominal' />
+            <column-instance column='[Department]' derivation='None' name='[none:Department:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_101]' derivation='User' name='[usr:Calculation_101:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Top Department]' derivation='None' name='[none:Top Department:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.access].[none:Top Department:nk]'>
+            <groupfilter function='member' level='[none:Top Department:nk]' member='&quot;Top 10&quot;' />
+          </filter>
+          <sort class='computed' column='[federated.access].[none:Department:nk]' direction='DESC' using='[federated.access].[usr:Calculation_101:qk]' />
+          <slices>
+            <column>[federated.access].[none:Top Department:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='label'>
+            <format attr='font-family' value='Arial' />
+            <format attr='font-size' value='9' />
+            <format attr='color' value='#2E1F5E' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='font-family' value='Arial' />
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='font-family' value='Arial' />
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <text column='[federated.access].[usr:Calculation_101:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#2E1F5E' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.access].[none:Department:nk]</rows>
+        <cols>[federated.access].[usr:Calculation_101:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name='Top Managers'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#2E1F5E' fontname='Arial' fontsize='12'>Manager teams holding the most unusual access</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Access Summary' name='federated.access' />
+          </datasources>
+          <datasource-dependencies datasource='federated.access'>
+            <column datatype='string' name='[Manager]' role='dimension' type='nominal' />
+            <column caption='Approved Outside Baseline' datatype='integer' default-format='n#,##0' name='[Calculation_104]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(IF [Baseline Status] = &apos;Outside baseline&apos; AND [Decision] = &apos;Approved&apos; THEN [Requests] ELSE 0 END)' />
+            </column>
+            <column datatype='string' name='[Top Manager]' role='dimension' type='nominal' />
+            <column-instance column='[Manager]' derivation='None' name='[none:Manager:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_104]' derivation='User' name='[usr:Calculation_104:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Top Manager]' derivation='None' name='[none:Top Manager:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.access].[none:Top Manager:nk]'>
+            <groupfilter function='member' level='[none:Top Manager:nk]' member='&quot;Top 10&quot;' />
+          </filter>
+          <sort class='computed' column='[federated.access].[none:Manager:nk]' direction='DESC' using='[federated.access].[usr:Calculation_104:qk]' />
+          <slices>
+            <column>[federated.access].[none:Top Manager:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='label'>
+            <format attr='font-family' value='Arial' />
+            <format attr='font-size' value='9' />
+            <format attr='color' value='#2E1F5E' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='font-family' value='Arial' />
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='font-family' value='Arial' />
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <text column='[federated.access].[usr:Calculation_104:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#5B3FA8' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.access].[none:Manager:nk]</rows>
+        <cols>[federated.access].[usr:Calculation_104:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name='Heat Map'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#2E1F5E' fontname='Arial' fontsize='12'>Risk heat map: likelihood x impact</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Risk Heat Map' name='federated.heat' />
+          </datasources>
+          <datasource-dependencies datasource='federated.heat'>
+            <column datatype='string' name='[Likelihood Label]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Impact Label]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Level]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Risk IDs]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Likelihood]' role='measure' type='quantitative' />
+            <column-instance column='[Likelihood Label]' derivation='None' name='[none:Likelihood Label:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Impact Label]' derivation='None' name='[none:Impact Label:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Level]' derivation='None' name='[none:Level:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Risk IDs]' derivation='None' name='[none:Risk IDs:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Likelihood]' derivation='Sum' name='[sum:Likelihood:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <sort class='computed' column='[federated.heat].[none:Likelihood Label:nk]' direction='DESC' using='[federated.heat].[sum:Likelihood:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-family' value='Arial' />
+            <format attr='font-size' value='11' />
+            <format attr='font-weight' value='bold' />
+            <format attr='color' value='#2E1F5E' />
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='font-family' value='Arial' />
+            <format attr='font-size' value='9' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Square' />
+            <encodings>
+              <color column='[federated.heat].[none:Level:nk]' />
+              <text column='[federated.heat].[none:Risk IDs:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.heat].[none:Likelihood Label:nk]</rows>
+        <cols>[federated.heat].[none:Impact Label:nk]</cols>
+      </table>
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name='Access Review'>
+      <style>
+        <style-rule element='table'>
+          <format attr='background-color' value='#ffffff' />
+        </style-rule>
+      </style>
+      <size maxheight='980' maxwidth='1300' minheight='980' minwidth='1300' />
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='6000' id='10' type-v2='text' w='100000' x='0' y='0'>
+          <formatted-text>
+            <run bold='true' fontcolor='#2E1F5E' fontname='Arial' fontsize='20'>Access Review &amp; Controls: Who Has Access They Should Not?</run>
+          </formatted-text>
+          <zone-style>
+            <format attr='background-color' value='#ffffff' />
+            <format attr='margin' value='6' />
+          </zone-style>
+        </zone>
+          <zone h='3500' id='11' type-v2='text' w='100000' x='0' y='6000'>
+          <formatted-text>
+            <run fontcolor='#6b6580' fontname='Arial' fontsize='10'>32,769 real access requests (Amazon Employee Access Challenge, 2010-2011). Access is unusual when no one else in the same department has that resource.</run>
+          </formatted-text>
+          <zone-style>
+            <format attr='background-color' value='#ffffff' />
+            <format attr='margin' value='6' />
+          </zone-style>
+        </zone>
+          <zone h='12500' id='20' name='KPI Requests' w='25000' x='0' y='9500'>
+          <zone-style>
+            <format attr='background-color' value='#ffffff' />
+            <format attr='margin' value='6' />
+          </zone-style>
+        </zone>
+          <zone h='12500' id='21' name='KPI Denial Rate' w='25000' x='25000' y='9500'>
+          <zone-style>
+            <format attr='background-color' value='#ffffff' />
+            <format attr='margin' value='6' />
+          </zone-style>
+        </zone>
+          <zone h='12500' id='22' name='KPI To Review' w='25000' x='50000' y='9500'>
+          <zone-style>
+            <format attr='background-color' value='#ffffff' />
+            <format attr='margin' value='6' />
+          </zone-style>
+        </zone>
+          <zone h='12500' id='23' name='KPI P1' w='25000' x='75000' y='9500'>
+          <zone-style>
+            <format attr='background-color' value='#ffffff' />
+            <format attr='margin' value='6' />
+          </zone-style>
+        </zone>
+          <zone h='30000' id='30' name='Baseline' w='33000' x='0' y='22000'>
+          <zone-style>
+            <format attr='background-color' value='#ffffff' />
+            <format attr='margin' value='6' />
+          </zone-style>
+        </zone>
+          <zone h='30000' id='31' name='Review Queue' w='33000' x='33000' y='22000'>
+          <zone-style>
+            <format attr='background-color' value='#ffffff' />
+            <format attr='margin' value='6' />
+          </zone-style>
+        </zone>
+          <zone h='30000' id='32' name='Heat Map' w='34000' x='66000' y='22000'>
+          <zone-style>
+            <format attr='background-color' value='#ffffff' />
+            <format attr='margin' value='6' />
+          </zone-style>
+        </zone>
+          <zone h='41000' id='33' name='Top Departments' w='50000' x='0' y='52000'>
+          <zone-style>
+            <format attr='background-color' value='#ffffff' />
+            <format attr='margin' value='6' />
+          </zone-style>
+        </zone>
+          <zone h='41000' id='34' name='Top Managers' w='50000' x='50000' y='52000'>
+          <zone-style>
+            <format attr='background-color' value='#ffffff' />
+            <format attr='margin' value='6' />
+          </zone-style>
+        </zone>
+          <zone h='7000' id='40' type-v2='text' w='100000' x='0' y='93000'>
+          <formatted-text>
+            <run fontcolor='#6b6580' fontname='Arial' fontsize='9'>Model: logistic regression, ROC AUC 0.88 on held-out data; reviewing the riskiest 10% of requests catches 66.5% of denials. Manager = the employee&apos;s manager, not the approver (approver is not in the data). Risks, controls (NIST SP 800-53) and fixes are in the GRC workbook.</run>
+          </formatted-text>
+          <zone-style>
+            <format attr='background-color' value='#ffffff' />
+            <format attr='margin' value='6' />
+          </zone-style>
+        </zone>
+        </zone>
+      </zones>
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='KPI Requests'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name='KPI Denial Rate'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name='KPI To Review'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name='KPI P1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name='Baseline'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name='Review Queue'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name='Top Departments'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name='Top Managers'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='worksheet' name='Heat Map'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+    </window>
+    <window class='dashboard' maximized='true' name='Access Review'>
+      <viewpoints>
+        <viewpoint name='KPI Requests'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI Denial Rate'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI To Review'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI P1'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Baseline'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Review Queue'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Top Departments'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Top Managers'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Heat Map'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+    </window>
+  </windows>
+</workbook>
